@@ -1,0 +1,14 @@
+﻿<Properties StartupConfiguration="{52CD9CFC-C783-4FDF-963A-E56EF5CC4CBC}|Default">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.checkpt2 PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="checkpt2/Program.cs">
+    <Files>
+      <File FileName="checkpt2/Program.cs" Line="50" Column="2" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

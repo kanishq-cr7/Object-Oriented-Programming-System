@@ -1,0 +1,99 @@
+// AREA OF TRIANGLE
+
+using static System.Console;
+namespace exam2
+{
+    internal class Program 
+    {
+        static void Main()
+        {
+            introductionMethod();
+            int height;
+            int width;
+            userInputs(out height, out width);
+            double area = computeMethod(height, width);
+            displayMethod(height,width,area);
+
+        }
+        public static void introductionMethod()
+        {
+            Console.WriteLine("This program is to used ");
+        }
+        public static void userInputs(out int height, out int width )
+        {
+            do { 
+                WriteLine("Enter the height");
+                height = Convert.ToInt32(Console.ReadLine());
+            }while(height <= 0);
+            do
+            {
+                WriteLine("Enter the width");
+                width = Convert.ToInt32(Console.ReadLine());
+            }while(width <= 0);
+        }
+        public static double computeMethod(int height, int width)
+        {
+            float area;
+            area = (height * width) / 2;
+            return area;
+        }
+        public static void displayMethod(int height, int width, double area )
+        {
+            WriteLine(" Height is {0}. Width is {1}. Area is {2}" , height, width, area.ToString("F2"));
+        }
+    }
+}
+
+
+
+// FUEL COST IN DOLLARS AND CENT
+
+
+
+using static System.Console;
+namespace fuel
+{
+    internal class fuel
+    {
+        static void Main()
+        {
+            introductionMethod();
+
+            int fuelInLitres;
+            double costPerLitre;
+            userInputs(out fuelInLitres, out costPerLitre);
+            double cost = computeMethod(fuelInLitres, costPerLitre);
+            displayMethod(fuelInLitres, costPerLitre, cost );
+        }
+        public static void introductionMethod()
+        {
+
+            WriteLine("this program is used to find fuel cost in dollars and cents");
+        }
+        public static void userInputs(out int fuelInLitres, out double costPerLitre)
+        {
+            do
+            {
+                Write("enter the no of litres of fuels filled");
+                fuelInLitres = Convert.ToInt32(Console.ReadLine());
+            } while (fuelInLitres <= 0);
+            do
+            {
+                Write("Enter the cost of the fuel");
+                costPerLitre = Convert.ToDouble(Console.ReadLine());
+            } while (costPerLitre <= 0);
+
+        }
+        public static double computeMethod(int fuelInLitres, double costPerLitre)
+        {
+            double cost;
+            cost = (fuelInLitres * costPerLitre);
+            return cost;
+        }
+        public static void displayMethod(int fuel, double cost, double totalcost)
+        {
+            WriteLine("fuel is {0}. cost is {1}. total cost is {2}", fuel, cost, totalcost.ToString("C"));
+        }
+
+    }
+}

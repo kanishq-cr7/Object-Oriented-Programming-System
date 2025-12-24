@@ -1,0 +1,14 @@
+﻿<Properties StartupConfiguration="{8B10F4F3-D71D-4B00-AD9A-E1855E0081CC}|Default">
+  <MonoDevelop.Ide.Workbench ActiveDocument="AnswerCheck/Program.cs">
+    <Files>
+      <File FileName="AnswerCheck/Program.cs" Line="51" Column="2" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.AnswerCheck PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>
